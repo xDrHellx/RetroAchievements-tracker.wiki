@@ -1,7 +1,3 @@
-# How to use the RetroAchievements tracker
-
-## Main Window
-
 ![Default/Focus View](https://i.imgur.com/NT0q1ns.png)
 
 The main window to control the Tracker.
