@@ -1,8 +1,11 @@
 Window for focusing on a particular achievement.
 
+# Window
+
+![Focus View](https://i.imgur.com/NT0q1ns.png)
 ![Focus Window](https://i.imgur.com/PFcoU9J.png)
 
-Customization:
+## Customization
 
 - `Window Background` Changes the background color of the window.
 - `Border` Changes the background color as well as enable/disable of the border around the achievement.
